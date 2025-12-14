@@ -1,0 +1,12 @@
+# Example regex patterns for testing
+# Each line is one pattern (TONE3 format)
+# Trying to generate: 安全第一目标效时进
+
+an1
+quan2
+di.
+yi.
+mu.
+.iao.
+shi.*
+jin.*
